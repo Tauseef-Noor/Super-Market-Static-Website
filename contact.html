@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - NBB Super Market</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/qr-codes.css">
+    <link rel="stylesheet" href="css/whatsapp-button.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .map-container {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        .map-iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="Images/Logo/Header Logo.png" alt="NBB Super Market Logo">
+                </a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html" class="active">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero">
+        <div class="contact-hero-image">
+            <img src="Images/gate picture/cont.png" alt="Contact Us">
+        </div>
+        <div class="container">
+            <div class="contact-hero-content">
+                <h1>Contact Us</h1>
+                <p>We'd love to hear from you! Reach out to us with any questions or feedback.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section class="contact-info">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Visit Us</h3>
+                    <div class="location">
+                        <h4>Dubai International City Branch</h4>
+                        <p>Prime Residency 1, GR 07</p>
+                        <p>Spain Cluster, International City, Dubai</p>
+                    </div>
+                    <div class="location" style="margin-top: 15px;">
+                        <h4>Dubai Liwan Branch</h4>
+                        <p>Liwan Dubai,</p>
+                        <p>Kay 2, Shop No #4, Wadi Al Safa 2.</p>
+                    </div>
+                    <div class="location" style="margin-top: 15px;">
+                        <h4>Sharjah Branch</h4>
+                        <p>Alkhan Oasis Building, SHOP #03</p>
+                        <p>Sharjah, UAE</p>
+                    </div>
+                </div>
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Call Us</h3>
+                    <div class="location">
+                        <h4>Dubai International City Branch</h4>
+                        <p><a href="tel:+971504763682">+971 50 476 3682</a></p>
+                        <p><a href="tel:+971505767982">+971 50 576 7982</a></p>
+                    </div>
+                    <div class="location" style="margin-top: 15px;">
+                        <h4>Dubai Liwan Branch</h4>
+                        <p><a href="tel:+971566587181">+971 56 658 7181</a></p>
+                        <p><a href="tel:+971556106503">+971 55 610 6503</a></p>
+                    </div>
+                    <div class="location" style="margin-top: 15px;">
+                        <h4>Sharjah Branch</h4>
+                        <p><a href="tel:+971508834130">+971 50 883 4130</a></p>
+                        <p><a href="tel:+971585790332">+971 58 579 0332</a></p>
+                    </div>
+                </div>
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Us</h3>
+                    <p>Feel free to contact us anytime at our email:</p>
+                    <p style="margin-top: 15px; word-break: break-all; font-size: 0.95em;">
+                        <a href="mailto:info@nbbuae.com">info@nbbuae.com</a>
+                    </p>
+                    <p style="font-size: 0.9em; margin-top: 15px; color: #666;">For all inquiries</p>
+                </div>
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="700">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Opening Hours</h3>
+                    <p>Monday - Sunday</p>
+                    <p>07:00 AM to 02:00 AM</p>
+                    <p>Open 7 days a week</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QR Codes Section -->
+    <section class="qr-codes-section">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 30px;">Follow Us on Social Media</h2>
+            <div class="qr-codes-container" data-aos="fade-up">
+                <div class="qr-card facebook">
+                    <h3>Facebook</h3>
+                    <div class="qr-content">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.facebook.com/share/1AzzpiWa3D/" alt="Facebook QR">
+                    </div>
+                    <p>Connect with us on Facebook</p>
+                </div>
+                <div class="qr-card instagram">
+                    <h3>Instagram</h3>
+                    <div class="qr-content">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.instagram.com/nbb_supermarket?igsh=MTVxMjR4aTNpcWJpYQ==" alt="Instagram QR">
+                    </div>
+                    <p>Follow us on Instagram</p>
+                </div>
+                <div class="qr-card tiktok">
+                    <h3>TikTok</h3>
+                    <div class="qr-content">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.tiktok.com/@nbb_supermarket?_t=ZS-8y34oyFc0YB&_r=1" alt="TikTok QR">
+                    </div>
+                    <p>Join us on TikTok</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="contact-form-container">
+                <div class="form-content" data-aos="fade-right">
+                    <h2>Send Us a Message</h2>
+                    <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn">Send Message</button>
+                    </form>
+                </div>
+                <div class="map-container" data-aos="fade-left">
+                    <iframe 
+                        class="map-iframe"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3608.174042695268!2d55.1539251!3d25.0443025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f6c5c5c5c5c5c%3A0x5f6c5c5c5c5c5c5c!2sResidency%201%20International%20City%20GR%2007!5e0!3m2!1sen!2sae!4v1623333333333!5m2!1sen!2sae" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-question">
+                        <h3>Do you offer home delivery?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer free home delivery for all orders. Our delivery service is fast and reliable.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-question">
+                        <h3>What are your store hours?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We are open Monday through Sunday from 07:00 AM to 02:00 AM.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-question">
+                        <h3>How can I place an order?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can place an order by visiting our store in person, calling our customer service number, or contacting us through the form on this page.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="faq-question">
+                        <h3>Do you source local products?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we prioritize local suppliers and farmers for our fresh produce and other products whenever possible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="Images/Logo/footer logo.png" alt="NBB Super Market Logo">
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact" style="font-size: 0.85em;">
+                    <h3>Contact Us</h3>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-map-marker-alt"></i> Prime Residency 1, GR 07, Dubai
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-map-marker-alt"></i> Liwan Dubai, Kay 2, Shop No #4, Wadi Al Safa 2
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-map-marker-alt"></i> Alkhan Oasis Bldg, SHOP #03, Sharjah
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-phone"></i> Dubai: <a href="tel:+971505767982" style="color: inherit;">+971 50 576 7982</a>
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-phone"></i> Dubai Liwan: <a href="tel:+971566587181" style="color: inherit;">+971 56 658 7181</a>
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-phone"></i> Sharjah: <a href="tel:+971508834130" style="color: inherit;">+971 50 883 4130</a>
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-envelope"></i> 
+                        <a href="mailto:info@nbbuae.com" style="color: inherit;">info@nbbuae.com</a>
+                    </p>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1AzzpiWa3D/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/nbb_supermarket?igsh=MTVxMjR4aTNpcWJpYQ==" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@nbb_supermarket?_t=ZS-8y34oyFc0YB&_r=1" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 NBB Super Market. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Update address in contact card to match the actual location
+        document.addEventListener('DOMContentLoaded', function() {
+            const visitUsCard = document.querySelector('.contact-card:first-child');
+            if (visitUsCard) {
+                visitUsCard.querySelector('p:first-child').textContent = 'Residency 1, GR 07';
+                visitUsCard.querySelector('p:last-child').textContent = 'International City, Dubai, UAE';
+            }
+        });
+    </script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/whatsapp-button.js"></script>
+</body>
+</html>

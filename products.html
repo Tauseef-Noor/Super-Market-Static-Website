@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - NBB Super Market</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/whatsapp-button.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="Images/Logo/Header Logo.png" alt="NBB Super Market Logo">
+                </a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Products Hero Section -->
+    <section class="products-hero">
+        <div class="products-hero-image">
+            <img src="Images/gate picture/page2.jpg" alt="Our Fresh Products">
+        </div>
+    </section>
+
+    <!-- Products Filter Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-filter" data-aos="fade-up">
+                <h2>Browse by Category</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">All Products</button>
+                    <button class="filter-btn" data-category="Fruits">Fruits</button>
+                    <button class="filter-btn" data-category="Vegetables">Vegetables</button>
+                    <button class="filter-btn" data-category="Dairy Products">Dairy Products</button>
+                    <button class="filter-btn" data-category="Beverages">Beverages</button>
+                    <button class="filter-btn" data-category="Meat & Seafood">Meat & Seafood</button>
+                    <button class="filter-btn" data-category="Grains & Staples">Grains & Staples</button>
+                    <button class="filter-btn" data-category="Snacks & Packaged Foods">Snacks & Packaged</button>
+                    <button class="filter-btn" data-category="Oils & Condiments">Oils & Condiments</button>
+                    <button class="filter-btn" data-category="Personal Care & Hygiene">Personal Care</button>
+                    <button class="filter-btn" data-category="Household & Miscellaneous">Household</button>
+                </div>
+            </div>
+
+            <div class="products-grid" id="products-container">
+                <!-- Products will be loaded dynamically via JavaScript -->
+                <div class="loading-animation">
+                    <div class="spinner"></div>
+                    <p>Loading products...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Modal for Zoom View -->
+    <div class="product-modal" id="product-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-image-container">
+                <img id="modal-image" src="" alt="Product Image">
+            </div>
+            <h3 id="modal-title"></h3>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="Images/Logo/footer logo.png" alt="NBB Super Market Logo">
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact" style="font-size: 0.85em;">
+                    <h3>Contact Us</h3>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-map-marker-alt"></i> Prime Residency 1, GR 07, Dubai
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-map-marker-alt"></i> Liwan Dubai, Kay 2, Shop No #4, Wadi Al Safa 2
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-map-marker-alt"></i> Alkhan Oasis Bldg, SHOP #03, Sharjah
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-phone"></i> Dubai: <a href="tel:+971505767982" style="color: inherit;">+971 50 576 7982</a>
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-phone"></i> Dubai Liwan: <a href="tel:+971566587181" style="color: inherit;">+971 56 658 7181</a>
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-phone"></i> Sharjah: <a href="tel:+971508834130" style="color: inherit;">+971 50 883 4130</a>
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-envelope"></i> 
+                        <a href="mailto:info@nbbuae.com" style="color: inherit;">info@nbbuae.com</a>
+                    </p>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1AzzpiWa3D/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/nbb_supermarket?igsh=MTVxMjR4aTNpcWJpYQ==" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@nbb_supermarket?_t=ZS-8y34oyFc0YB&_r=1" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 NBB Super Market. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/whatsapp-button.js"></script>
+</body>
+</html>

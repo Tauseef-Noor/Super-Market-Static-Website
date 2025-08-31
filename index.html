@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBB Super Market - Fresh Groceries & More</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/whatsapp-button.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="Images/Logo/Header Logo.png" alt="NBB Super Market Logo">
+                </a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 data-aos="fade-up" data-aos-delay="200">Welcome to<br><span class="nature-text">Natures</span> <span class="big-text">Big</span> <span class="basket-text">Basket</span></h1>
+            <p data-aos="fade-up" data-aos-delay="400">Fresh foods, affordable prices, and free delivery right to your doorstep</p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="600">
+                <a href="products.html" class="btn primary-btn">Explore Products</a>
+                <a href="about.html" class="btn secondary-btn">Learn More</a>
+            </div>
+            <div class="hero-social" data-aos="fade-up" data-aos-delay="800">
+                <a href="https://www.facebook.com/share/1AzzpiWa3D/" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/nbb_supermarket?igsh=MTVxMjR4aTNpcWJpYQ==" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@nbb_supermarket?_t=ZS-8y34oyFc0YB&_r=1" class="social-icon"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+        <div class="hero-animation">
+            <div class="floating-item item1" data-aos="fade-left" data-aos-delay="300"><img src="Images/categories/Fruits/Apple.png" alt="Apple"></div>
+            <div class="floating-item item2" data-aos="fade-right" data-aos-delay="500"><img src="Images/categories/Oils & Condiments/Amir Cooking Oil.png" alt="Amir Cooking Oil"></div>
+            <div class="floating-item item3" data-aos="fade-up" data-aos-delay="700"><img src="Images/categories/Dairy Products/Almarai Fresh Milk.png" alt="Almarai Fresh Milk"></div>
+            
+            <!-- Moving grocery items across the screen -->
+            <div class="moving-grocery moving-item1"><img src="Images/categories/Fruits/Orange.png" alt="Orange"></div>
+            <div class="moving-grocery moving-item2"><img src="Images/categories/Vegetables/tomato.png" alt="Tomato"></div>
+            <div class="moving-grocery moving-item3"><img src="Images/categories/Fruits/Banana.png" alt="Banana"></div>
+            <div class="moving-grocery moving-item4"><img src="Images/categories/Snacks & Packaged Foods/Lays Chips 204 gm.png" alt="Lays Chips"></div>
+            <div class="moving-grocery moving-item5"><img src="Images/categories/Beverages/Frooto mango drink.png" alt="Mango Drink"></div>
+        </div>
+        
+        <!-- Mouse following items -->
+        <div class="mouse-follow-container" id="mouse-follow-container">
+            <div class="mouse-follow-item" id="follow-item1">
+                <img src="Images/categories/Fruits/Strawberry.png" alt="Strawberry">
+            </div>
+            <div class="mouse-follow-item" id="follow-item2">
+                <img src="Images/categories/Vegetables/Broccoli.png" alt="Broccoli">
+            </div>
+            <div class="mouse-follow-item" id="follow-item3">
+                <img src="Images/categories/Dairy Products/Cheese.png" alt="Cheese">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Why Choose NBB Super Market?</h2>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Free Delivery</h3>
+                    <p>We deliver your groceries right to your doorstep at no extra cost.</p>
+                </div>
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick and efficient delivery service to save your valuable time.</p>
+                </div>
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Fresh Foods</h3>
+                    <p>We guarantee the freshness of all our products.</p>
+                </div>
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="700">
+                    <div class="feature-icon">
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <h3>Affordable Prices</h3>
+                    <p>Quality products at prices that won't break the bank.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Featured Products</h2>
+            <div class="category-filter" data-aos="fade-up">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="Fruits">Fruits</button>
+                <button class="filter-btn" data-category="Vegetables">Vegetables</button>
+                <button class="filter-btn" data-category="Dairy Products">Dairy</button>
+                <button class="filter-btn" data-category="Beverages">Beverages</button>
+            </div>
+            <div class="products-grid">
+                <!-- Products will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section Preview -->
+    <section class="about-preview">
+        <div class="container">
+            <div class="about-content" data-aos="fade-right">
+                <h2>About NBB Super Market</h2>
+                <p>At NBB Super Market, we are committed to providing the highest quality groceries and household items to our valued customers. Our mission is to make grocery shopping a delightful experience.</p>
+                <a href="about.html" class="btn primary-btn">Learn More About Us</a>
+            </div>
+            <div class="about-image" data-aos="fade-left">
+                <img src="Images/gate picture/storefront.jpg" alt="NBB Super Market Store">
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team Section -->
+    <section class="home-team">
+        <div class="container">
+            <div class="home-team-wrapper">
+                <div class="team-image-side" data-aos="fade-right">
+                    <div class="team-image-container">
+                        <img src="Images/gate picture/team.jpg" alt="NBB Super Market Team" loading="lazy">
+                    </div>
+                </div>
+                
+                <div class="team-content-side" data-aos="fade-left">
+                    <h2 class="section-title">Meet Our <span class="highlight">Team</span></h2>
+                    <p class="team-intro">At NBB Super Market, we're proud of our dedicated team of professionals who work tirelessly to bring you the best shopping experience.</p>
+                    
+                    <div class="team-features">
+                        <div class="team-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h3>Expert Staff</h3>
+                                <p>Knowledgeable and friendly team members ready to assist you.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="team-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h3>Quality Focus</h3>
+                                <p>Dedicated to providing only the best products for our customers.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="team-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-hand-holding-heart"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h3>Customer Service</h3>
+                                <p>We prioritize your satisfaction with our exceptional service.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="team-cta">
+                        <a href="about.html" class="btn primary-btn">Meet Our Full Team</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="brands-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Our Trusted <span class="highlight">Brands</span></h2>
+                <p class="section-subtitle">We partner with the world's leading brands to bring you the best quality products</p>
+            </div>
+            
+            <div class="brands-slider" data-aos="fade-up" data-aos-delay="200">
+                <div class="brands-track">
+                    <!-- Brand logos will be duplicated for infinite scroll effect -->
+                    <div class="brand-item">
+                        <img src="Images/gate picture/nescafe.png" alt="Nescafe" loading="lazy">
+                    </div>
+                    <div class="brand-item">
+                        <img src="Images/gate picture/nestle.png" alt="Nestle" loading="lazy">
+                    </div>
+                    <div class="brand-item">
+                        <img src="Images/gate picture/cocacola.png" alt="Coca Cola" loading="lazy">
+                    </div>
+                    <div class="brand-item">
+                        <img src="Images/gate picture/pepsi.png" alt="Pepsi" loading="lazy">
+                    </div>
+                    <div class="brand-item">
+                        <img src="Images/gate picture/fru.png" alt="Unilever" loading="lazy">
+                    </div>
+                    <div class="brand-item">
+                        <img src="Images/gate picture/shaklan.png" alt="Kellogg's" loading="lazy">
+                    </div>
+                    <div class="brand-item">
+                        <img src="Images/gate picture/lays.png" alt="Danone" loading="lazy">
+                    </div>
+                    <div class="brand-item">
+                        <img src="Images/gate picture/neralla.png" alt="Danone" loading="lazy">
+                    </div>
+                    <!-- Duplicate for infinite effect -->
+                    <div class="brand-item">
+                        <img src="Images/gate picture/nescafe.png" alt="Nescafe" loading="lazy">
+                    </div>
+                    <div class="brand-item">
+                        <img src="Images/gate picture/nestle.png" alt="Nestle" loading="lazy">
+                    </div>
+                    <div class="brand-item">
+                        <img src="Images/gate picture/cocacola.png" alt="Coca Cola" loading="lazy">
+                    </div>
+                    <div class="brand-item">
+                        <img src="Images/gate picture/pepsi.png" alt="Pepsi" loading="lazy">
+                    </div>
+                    <div class="brand-item">
+                        <img src="Images/gate picture/fru.png" alt="Unilever" loading="lazy">
+                    </div>
+                    <div class="brand-item">
+                        <img src="Images/gate picture/shaklan.png" alt="Kellogg's" loading="lazy">
+                    </div>
+                    <div class="brand-item">
+                        <img src="Images/gate picture/lays.png" alt="Danone" loading="lazy">
+                    </div>
+                    <div class="brand-item">
+                        <img src="Images/gate picture/neralla.png" alt="Danone" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-question">
+                        <h3>Do you offer home delivery?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer free home delivery for all orders. Our delivery service is fast and reliable.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-question">
+                        <h3>What are your store hours?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We are open Monday through Sunday from 07:00 AM to 02:00 AM.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-question">
+                        <h3>How can I place an order?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can place an order by visiting our store in person, calling our customer service number, or contacting us through our website.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="faq-question">
+                        <h3>Do you source local products?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we prioritize local suppliers and farmers for our fresh produce and other products whenever possible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="Images/Logo/footer logo.png" alt="NBB Super Market Logo">
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact" style="font-size: 0.85em;">
+                    <h3>Contact Us</h3>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-map-marker-alt"></i> Prime Residency 1, GR 07, Dubai
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-map-marker-alt"></i> Liwan Dubai, Kay 2, Shop No #4, Wadi Al Safa 2
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-map-marker-alt"></i> Alkhan Oasis Bldg, SHOP #03, Sharjah
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-phone"></i> Dubai: <a href="tel:+971505767982" style="color: inherit;">+971 50 576 7982</a>
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-phone"></i> Dubai Liwan: <a href="tel:+971566587181" style="color: inherit;">+971 56 658 7181</a>
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-phone"></i> Sharjah: <a href="tel:+971508834130" style="color: inherit;">+971 50 883 4130</a>
+                    </p>
+                    <p style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <i class="fas fa-envelope"></i> 
+                        <a href="mailto:info@nbbuae.com" style="color: inherit;">info@nbbuae.com</a>
+                    </p>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1AzzpiWa3D/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/nbb_supermarket?igsh=MTVxMjR4aTNpcWJpYQ==" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@nbb_supermarket?_t=ZS-8y34oyFc0YB&_r=1" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 NBB Super Market. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/whatsapp-button.js"></script>
+</body>
+</html>
